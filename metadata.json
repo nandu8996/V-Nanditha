@@ -1,0 +1,6 @@
+{
+  "name": "Emergency Blood Donor Finder System",
+  "description": "A bilingual healthcare platform helping patients and families locate verified, compatible blood donors quickly during medical emergencies.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
